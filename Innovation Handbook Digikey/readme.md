@@ -1,4 +1,4 @@
-Here is an PDF version of Digikey's *Innovation Handbook.*  
+Here is a PDF version of Digikey's *Innovation Handbook.*  
 and a compressed .ZIP version  
   
 This link also has the contents of the handbook and includes layouts for  
